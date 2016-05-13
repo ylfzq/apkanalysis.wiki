@@ -1,5 +1,5 @@
 # Welcome to the apkanalysis wiki!
-这个工具前后用了好多天的时间查阅资料并不断修改才完成。本工具可以用于读取apk包的大量信息，无其他依赖。可以直接通过命令行运行，也可以当作架包使用。
+这个工具前后用了好多天的时间查阅资料并不断修改才完成。本工具可以用于读取apk包的大量信息，无其他依赖。可以直接通过命令行运行，也可以当作架包使用。  
 命令行方式使用举例：
 获取AndroidManifest.xml文件中定义的versionCode：
 ```
@@ -36,7 +36,7 @@ ApkAnalysis apkAnalysis = ApkAnalysis.getApkReader(apkFilePath);
 <pre>
 Apk分析工具 v1.0.7	编译时JDK版本：1.6.0_33	当前JRE版本：1.6.0_33
 作者：周骞	发布日期：2015-01-08
-\---------------------------------------------------
+---------------------------------------------------
 ApkAnalysis <filePath> [-versionCode] [-versionName] [-packageName]...
 可用的选项：
 	-versionCode	版本号
